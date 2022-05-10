@@ -1,0 +1,7 @@
+# TEAM MEMBERS DETAILS
+
+![Team -15](https://img.freepik.com/free-vector/technician-builders-engineers-mechanics_9026-2.jpg) 
+
+   |   NAME   |     USN     |    ROLL.NO  |   CONTACT   |
+   |----------|-------------|-------------|-------------|
+   |Goutami Naragund|01FE21BEC177|1560|8296969983|
