@@ -5,3 +5,4 @@
    |   NAME   |     USN     |    ROLL.NO  |   CONTACT   |
    |----------|-------------|-------------|-------------|
    |Goutami Naragund|01FE21BEC177|1560|8296969983|
+   |Shrihari Joshi|01FE21BEC184|1566|9019183669|
